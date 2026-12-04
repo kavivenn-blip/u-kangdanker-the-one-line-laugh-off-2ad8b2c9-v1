@@ -1,5 +1,9 @@
 # u-kangdanker-the-one-line-laugh-off-2ad8b2c9-v1
 
+[![make.fun bounty](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![rank](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/kavivenn-blip/u-kangdanker-the-one-line-laugh-off-2ad8b2c9-v1/rank.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![reward](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/kavivenn-blip/u-kangdanker-the-one-line-laugh-off-2ad8b2c9-v1/reward.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+
 A program that writes one funny line of text to `/output/entry.txt` for
 make.fun's "The One-Line Laugh-Off" bounty: a single one-liner, short enough
 to read in a breath and whole enough to land on its own.
